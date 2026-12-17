@@ -1,9 +1,9 @@
 {
-  "version": "2.1.7",
-  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.7/Stryde.zip",
+  "version": "2.1.8",
+  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.8/Stryde.zip",
   "mirrors": ["https://nestyyyyyy.github.io/stryde/guncelleme/Stryde.zip", "https://cdn.jsdelivr.net/gh/Nestyyyyyy/stryde@main/docs/guncelleme/Stryde.zip"],
-  "sha256": "c0ea93f47a884c8c04798fdd613695bb97126e1ad9fb8dc1e55eef84709702de",
-  "sig": "MEYCIQCjPWlkxrQZqORsHmf7uPSL+OTKbNYkHt6XtUJBOe0CwwIhAKZUHpciOoA1rByr6H5iTLQOiKGxAoJO6eQJdGCgu2Hc",
-  "notes": "Stryde zorla kapatılır ya da çökerse DNS ayarı artık kendiliğinden geri alınıyor; internet kesilmiyor.",
-  "notes_en": "If Stryde is force-closed or crashes, your DNS setting is now restored automatically so the internet keeps working."
+  "sha256": "3ff35fdfd0d9b7b523d68482f7b1dfbea2dd0f95401a0cd41cdc66c7814d133e",
+  "sig": "MEUCIQC/e30D6ID+zvx2EcOsZCy0mtVbKJNYEYHbRDec2I0WcQIgeUU1uHzBc7VRmjOUw0AVkOspIEsNopfMnqmABmBk91Y=",
+  "notes": "Zorunlu güncellemeler artık kendiliğinden kuruluyor. Yeni: İnterneti onar düğmesi, Roblox ve Discord koruma açılarak başlatılıyor; ayrıca güvenilirlik düzeltmeleri.",
+  "notes_en": "Mandatory updates now install by themselves. New: a Repair internet button, Roblox and Discord start with protection already on, and several reliability fixes."
 }
