@@ -1,9 +1,9 @@
 {
-  "version": "2.1.6",
-  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.6/Stryde.zip",
+  "version": "2.1.7",
+  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.7/Stryde.zip",
   "mirrors": ["https://nestyyyyyy.github.io/stryde/guncelleme/Stryde.zip", "https://cdn.jsdelivr.net/gh/Nestyyyyyy/stryde@main/docs/guncelleme/Stryde.zip"],
-  "sha256": "22b90407cd57024e7172db0bb13a913f47e7fc8c2be28076c73138cbd88bcc31",
-  "sig": "MEUCIDwLtv9+ZGNUBk7GLIXUTWY2X8ATa7pdbIXTBFgP4KlWAiEA6nGvESlrc9uT1Q+z9mgCLyF6PxNOUur7MLozaFYSwn8=",
-  "notes": "Yeni görünüm: renkli ve yuvarlak sol menü, kutusundan çıkmış güç düğmesi, yumuşak köşeli cam kartlar, hap biçimli düğmeler ve belirgin ortam ışığı.",
-  "notes_en": "A new look: a colourful rounded sidebar, the power button out in the open instead of inside a box, softly rounded glass cards, pill-shaped buttons and a clearly visible ambient light."
+  "sha256": "c0ea93f47a884c8c04798fdd613695bb97126e1ad9fb8dc1e55eef84709702de",
+  "sig": "MEYCIQCjPWlkxrQZqORsHmf7uPSL+OTKbNYkHt6XtUJBOe0CwwIhAKZUHpciOoA1rByr6H5iTLQOiKGxAoJO6eQJdGCgu2Hc",
+  "notes": "Stryde zorla kapatılır ya da çökerse DNS ayarı artık kendiliğinden geri alınıyor; internet kesilmiyor.",
+  "notes_en": "If Stryde is force-closed or crashes, your DNS setting is now restored automatically so the internet keeps working."
 }
