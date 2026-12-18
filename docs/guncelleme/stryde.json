@@ -1,9 +1,9 @@
 {
-  "version": "2.1.9",
-  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.9/Stryde.zip",
+  "version": "2.1.10",
+  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.10/Stryde.zip",
   "mirrors": ["https://nestyyyyyy.github.io/stryde/guncelleme/Stryde.zip", "https://cdn.jsdelivr.net/gh/Nestyyyyyy/stryde@main/docs/guncelleme/Stryde.zip"],
-  "sha256": "b4049e9bf9655b91ac0e390e5d3b8b308518590039fb18d97943c49712cce84a",
-  "sig": "MEYCIQDg9JBITGJW60eUncj+MTFy8o6HElhfSzxzzD1EHV/Y+QIhAPBnp1LKBZj++H91PQmkv6Cv1Z8Rp2fVR1i1RF0C+nfp",
-  "notes": "Beş yenilik: küçük pencere modu, her yerden çalışan kısayol tuşu (Ctrl + Shift + F8), ayarlarda son değişiklikler listesi, tepsi menüsünden Roblox ve Discord'u açma, iki yeni vurgu rengi.",
-  "notes_en": "Five additions: a small window mode, a shortcut key that works from anywhere (Ctrl + Shift + F8), a recent changes list in Settings, opening Roblox and Discord from the tray menu, and two new accent colours."
+  "sha256": "922e84dcc51d960fd0557f99138dcc9602d490c13d97b377c84eef931202e2e7",
+  "sig": "MEQCIDG55NBf6aaSublFbUqDGjafhtgBF1xJSq+bYaCeIhEyAiAW7LSbbtM9pgErG0Wz6Hohl9ePCkmSmR+9eA35AU04eA==",
+  "notes": "Her temanın artık kendi logosu var: uygulamada, görev çubuğunda, saatin yanında ve masaüstü kısayolunda temayla birlikte değişir. Tema seçicide de logolar görünüyor.",
+  "notes_en": "Every theme now has its own logo: it changes with the theme in the app, on the taskbar, next to the clock and on the desktop shortcut. The theme picker now shows the logos."
 }
