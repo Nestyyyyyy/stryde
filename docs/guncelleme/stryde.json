@@ -1,9 +1,9 @@
 {
-  "version": "2.1.8",
-  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.8/Stryde.zip",
+  "version": "2.1.9",
+  "url": "https://github.com/Nestyyyyyy/stryde/releases/download/v2.1.9/Stryde.zip",
   "mirrors": ["https://nestyyyyyy.github.io/stryde/guncelleme/Stryde.zip", "https://cdn.jsdelivr.net/gh/Nestyyyyyy/stryde@main/docs/guncelleme/Stryde.zip"],
-  "sha256": "3ff35fdfd0d9b7b523d68482f7b1dfbea2dd0f95401a0cd41cdc66c7814d133e",
-  "sig": "MEUCIQC/e30D6ID+zvx2EcOsZCy0mtVbKJNYEYHbRDec2I0WcQIgeUU1uHzBc7VRmjOUw0AVkOspIEsNopfMnqmABmBk91Y=",
-  "notes": "Zorunlu güncellemeler artık kendiliğinden kuruluyor. Yeni: İnterneti onar düğmesi, Roblox ve Discord koruma açılarak başlatılıyor; ayrıca güvenilirlik düzeltmeleri.",
-  "notes_en": "Mandatory updates now install by themselves. New: a Repair internet button, Roblox and Discord start with protection already on, and several reliability fixes."
+  "sha256": "b4049e9bf9655b91ac0e390e5d3b8b308518590039fb18d97943c49712cce84a",
+  "sig": "MEYCIQDg9JBITGJW60eUncj+MTFy8o6HElhfSzxzzD1EHV/Y+QIhAPBnp1LKBZj++H91PQmkv6Cv1Z8Rp2fVR1i1RF0C+nfp",
+  "notes": "Beş yenilik: küçük pencere modu, her yerden çalışan kısayol tuşu (Ctrl + Shift + F8), ayarlarda son değişiklikler listesi, tepsi menüsünden Roblox ve Discord'u açma, iki yeni vurgu rengi.",
+  "notes_en": "Five additions: a small window mode, a shortcut key that works from anywhere (Ctrl + Shift + F8), a recent changes list in Settings, opening Roblox and Discord from the tray menu, and two new accent colours."
 }
